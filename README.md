@@ -13,7 +13,7 @@
 <p align="center">
 frankie or yena, give me nicknames, i love them . ♡ 
 <p align="center">
-  frank iero ultimate fan i love him so much!
+  frank iero nonsharing yume !
 <p align="center">
 ㅤㅤㅤ ㅤhuge orbit, my, gllit, and once . dni if u dont like kpop (,; ⩌ ;,)
   
